@@ -4,7 +4,7 @@
 
 <!-- mcp-name: com.upscrape/mcp -->
 
-Real-time data APIs for 60+ commerce, grocery, social and maps platforms, over
+Real-time data APIs for 80+ commerce, grocery, social and maps platforms, over
 one remote MCP server. AI clients such as Claude, ChatGPT, Cursor, VS Code,
 Codex and Gemini CLI connect with OAuth and get structured JSON from the live
 source.
