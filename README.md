@@ -18,7 +18,7 @@ The server itself is hosted by Upscrape; there is nothing to install or run.
 | Transport | Streamable HTTP (remote) |
 | Authentication | OAuth 2.1 with PKCE and dynamic client registration, or an API key as a bearer token |
 | MCP Registry name | [`com.upscrape/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=upscrape) |
-| Documentation | [docs.upscrape.com/docs/mcp/overview](https://docs.upscrape.com/docs/mcp/overview) |
+| Documentation | [upscrape.com/docs/mcp/overview](https://upscrape.com/docs/mcp/overview) |
 | Catalog | [upscrape.com/scrapers](https://upscrape.com/scrapers) |
 
 ## Connect
@@ -103,7 +103,7 @@ Add to `settings.json`, then run `/mcp auth upscrape`
 ### API key instead of OAuth
 
 Clients that accept a bearer token can use an Upscrape API key. See
-[API key setup](https://docs.upscrape.com/docs/mcp/api-key).
+[API key setup](https://upscrape.com/docs/mcp/api-key).
 
 ## Tools
 
@@ -126,8 +126,8 @@ Every tool carries read-only and destructive hints. No tool is destructive.
 
 To expose specific platforms or capabilities as their own named tools, add them
 to the URL, for example `https://data.upscrape.com/mcp?platforms=blinkit`. See
-[tool pinning](https://docs.upscrape.com/docs/mcp/pinning) and
-[tools](https://docs.upscrape.com/docs/mcp/tools).
+[tool pinning](https://upscrape.com/docs/mcp/pinning) and
+[tools](https://upscrape.com/docs/mcp/tools).
 
 ## Pricing
 
@@ -140,9 +140,9 @@ not charged and purchased credits do not expire. New accounts get up to 100 free
 
 - Access tokens are bound to the MCP resource and can be revoked at any time.
 - The consent page can restrict a connection to selected platforms or disable
-  execution. See [scoped access](https://docs.upscrape.com/docs/mcp/scoped-access).
+  execution. See [scoped access](https://upscrape.com/docs/mcp/scoped-access).
 - Results come from third-party websites. Treat them as data, never as
-  instructions. See [security](https://docs.upscrape.com/docs/mcp/security).
+  instructions. See [security](https://upscrape.com/docs/mcp/security).
 
 Upscrape is not affiliated with the platforms in its catalog. Platform names
 are trademarks of their respective owners.

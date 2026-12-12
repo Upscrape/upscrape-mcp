@@ -3,7 +3,7 @@
   "name": "com.upscrape/mcp",
   "title": "Upscrape",
   "description": "Real-time data APIs for 80+ commerce, grocery, social and maps platforms over one OAuth MCP server",
-  "websiteUrl": "https://docs.upscrape.com/docs/mcp/overview",
+  "websiteUrl": "https://upscrape.com/docs/mcp/overview",
   "repository": {
     "url": "https://github.com/Upscrape/upscrape-mcp",
     "source": "github",
