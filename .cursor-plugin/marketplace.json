@@ -1,0 +1,14 @@
+{
+  "name": "upscrape-skills",
+  "owner": {
+    "name": "Upscrape",
+    "email": "ashish@upscrape.com"
+  },
+  "plugins": [
+    {
+      "name": "upscrape-skills",
+      "source": "./",
+      "description": "Live data from more than 80 commerce, grocery, pharmacy, jobs, social, ads, maps and trends sites, plus skills that turn it into an answer. Data by Upscrape."
+    }
+  ]
+}

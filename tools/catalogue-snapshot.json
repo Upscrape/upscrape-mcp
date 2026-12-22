@@ -1,0 +1,2772 @@
+{
+ "generated_at": "2026-12-10T13:59:38+00:00",
+ "source": "live catalogue (upscrape_search_capabilities), trimmed to id and timeout_ms",
+ "platforms": [
+  {
+   "id": "agoda",
+   "capabilities": [
+    {
+     "id": "agoda.hotel.gallery",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "agoda.hotel.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "agoda.hotel.reviews",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "agoda.hotel.rooms",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "agoda.search.hotels",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "aldi",
+   "capabilities": [
+    {
+     "id": "aldi.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "aldi.category.products.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "aldi.product.detail.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "aldi.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "aldi.promotions.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "amazon",
+   "capabilities": [
+    {
+     "id": "amazon.bestsellers.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.category.tree",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.deals.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.product.offers",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.products.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.seller.feedback",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.seller.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "amazon.seller.products",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "apollo-pharmacy",
+   "capabilities": [
+    {
+     "id": "apollo-pharmacy.brand.products",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "apollo-pharmacy.categories.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.category.products",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "apollo-pharmacy.pincode.check",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.product.offers",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.product.reviews",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.product.substitutes",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.search.products",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "apollo-pharmacy.stores.near",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "apollo-pharmacy.trending.searches",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "arena",
+   "capabilities": [
+    {
+     "id": "arena.block.connections-list",
+     "timeout_ms": 15000
+    },
+    {
+     "id": "arena.block.get",
+     "timeout_ms": 10000
+    },
+    {
+     "id": "arena.channel.blocks-list",
+     "timeout_ms": 15000
+    },
+    {
+     "id": "arena.channel.get",
+     "timeout_ms": 10000
+    },
+    {
+     "id": "arena.explore.get",
+     "timeout_ms": 15000
+    },
+    {
+     "id": "arena.profile.blocks-list",
+     "timeout_ms": 15000
+    },
+    {
+     "id": "arena.profile.channels-list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "arena.profile.get",
+     "timeout_ms": 10000
+    },
+    {
+     "id": "arena.search",
+     "timeout_ms": 15000
+    }
+   ]
+  },
+  {
+   "id": "asda",
+   "capabilities": [
+    {
+     "id": "asda.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "asda.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "asda.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "asda.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "asda.promotions.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "ashby",
+   "capabilities": [
+    {
+     "id": "ashby.application-form-schema",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ashby.company-board-discovery",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ashby.job.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ashby.jobs.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "blinkit",
+   "capabilities": [
+    {
+     "id": "blinkit.categories",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "blinkit.category.products",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "blinkit.eta",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "blinkit.location",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "blinkit.merchant.coverage",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "blinkit.product",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "blinkit.promotions",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "blinkit.search",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "bluesky",
+   "capabilities": [
+    {
+     "id": "bluesky.actor.get_followers",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.actor.get_follows",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.actor.get_profile",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.actor.resolve_handle",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.actor.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_author_feed",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_feed",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_feed_generators",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_likes",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_post_thread",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_reposted_by",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.get_trending_topics",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "bluesky.feed.search_posts",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "builtwith",
+   "capabilities": [
+    {
+     "id": "builtwith.sites.top",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "builtwith.trends.popular",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "carrefourksa",
+   "capabilities": [
+    {
+     "id": "carrefourksa.categories.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "carrefourksa.category.products.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "carrefourksa.product.detail.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "carrefourksa.products.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "carrefourksa.promotions.list",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "discord",
+   "capabilities": [
+    {
+     "id": "discord.server.get_widget",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "discord.server.resolve_invite",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "discord.snowflake.inspect",
+     "timeout_ms": 5000
+    }
+   ]
+  },
+  {
+   "id": "facebook",
+   "capabilities": [
+    {
+     "id": "facebook.ads-library.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "facebook.comment-replies.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "facebook.event.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.group-posts.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "facebook.group.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "facebook.marketplace-listing.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.page-about.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.page-events.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "facebook.page-photos.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "facebook.page-posts.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "facebook.page-reels.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "facebook.page-videos.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "facebook.page.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.post-comments.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "facebook.post.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.reel.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.video-transcript.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "facebook.video.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "fb-adlibrary",
+   "capabilities": [
+    {
+     "id": "fb-adlibrary.ad.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "fb-adlibrary.ad.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "fb-adlibrary.advertiser-ads.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "fb-adlibrary.advertiser.discover",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "flipkart",
+   "capabilities": [
+    {
+     "id": "flipkart.category.products",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "flipkart.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "flipkart.product.offers",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "flipkart.product.reviews",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "flipkart.product.sellers",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "flipkart.search.categories",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "flipkart.search.listings",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "flipkart-minutes",
+   "capabilities": [
+    {
+     "id": "flipkart-minutes.catalog.list",
+     "timeout_ms": 600000
+    },
+    {
+     "id": "flipkart-minutes.categories.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "flipkart-minutes.category.products.list",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "flipkart-minutes.location.serviceability",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "flipkart-minutes.product.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "flipkart-minutes.products.search",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "flipkart-minutes.store.get",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "foundit",
+   "capabilities": [
+    {
+     "id": "foundit.company.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "foundit.company.jobs",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "foundit.job.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "foundit.jobs.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "foundit.jobs.trending",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "foundit.locations.popular",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "foundit.locations.top",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "foundit.skills.trending",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "google-adstransparency",
+   "capabilities": [
+    {
+     "id": "google-adstransparency.advertiser-ads.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "google-adstransparency.advertiser.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "google-adstransparency.creative.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "google-adstransparency.creative.search",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "googlemaps",
+   "capabilities": [
+    {
+     "id": "googlemaps.enrich",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "googlemaps.nearby",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "googlemaps.place",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "googlemaps.reviews",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "googlemaps.search",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "google_trends",
+   "capabilities": [
+    {
+     "id": "google_trends.interest.by_region",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "google_trends.interest.over_time",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "google_trends.related.queries",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "google_trends.trending.daily",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "google_trends.trending.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "capabilities": [
+    {
+     "id": "greenhouse.board.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.departments.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.departments.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.jobs.details",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.jobs.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.offices.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "greenhouse.offices.list",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "hungerstation",
+   "capabilities": [
+    {
+     "id": "hungerstation.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "hungerstation.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "hungerstation.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "hungerstation.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "hungerstation.vendor.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "ikea",
+   "capabilities": [
+    {
+     "id": "ikea.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ikea.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ikea.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ikea.stock.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ikea.stores.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "iceland",
+   "capabilities": [
+    {
+     "id": "iceland.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "iceland.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "iceland.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "iceland.products.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "iceland.promotions.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "iceland.reviews.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "iceland.store.get",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "instagram",
+   "capabilities": [
+    {
+     "id": "instagram.audio-reels.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.comments.list",
+     "timeout_ms": 240000
+    },
+    {
+     "id": "instagram.embed.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.explore.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.hashtag-posts.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.hashtag.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.highlights.items.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.highlights.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.location.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.popular.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.post.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.profile-posts.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.profile.basic",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.profile.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instagram.profile.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.reels.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.reels.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.reels.trending",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.topic.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "instagram.topics.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "instahyre",
+   "capabilities": [
+    {
+     "id": "instahyre.company.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.company.jobs.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.industries.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.job.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.job_functions.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.jobs.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "instahyre.locations.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "internshala",
+   "capabilities": [
+    {
+     "id": "internshala.company.careers",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.company.profile",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.company.salaries_perks",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.internship.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.internships.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.job.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.jobs.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.training_course.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "internshala.training_courses.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "jiomart",
+   "capabilities": [
+    {
+     "id": "jiomart.ads.sponsored.products",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.brands.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.category.filters.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.collection.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.collections.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.departments.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.fulfillment.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.home.listing",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.location.pincode.lookup",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.logistics.countries",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.navigations.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.pages.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.product.availability.scan",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "jiomart.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "jiomart.products.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "keeta",
+   "capabilities": [
+    {
+     "id": "keeta.categories.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "keeta.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "keeta.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "keeta.products.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "keeta.store.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "kick",
+   "capabilities": [
+    {
+     "id": "kick.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.categories.top",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.category.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.channel.chat",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.channel.clips",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.channel.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.channel.leaderboards",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.channel.videos",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.clip.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.livestreams",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "kick.video.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "lidl",
+   "capabilities": [
+    {
+     "id": "lidl.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "lidl.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "lidl.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "lidl.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "lidl.promotions.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "lidl.stores.list",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "linkedin",
+   "capabilities": [
+    {
+     "id": "linkedin.article.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.company.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.company.jobs",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "linkedin.company.life.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.company.posts",
+     "timeout_ms": 240000
+    },
+    {
+     "id": "linkedin.company.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.job.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.jobs.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "linkedin.learning.course.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.newsletter.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.post.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.post.transcript.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "linkedin.profile.get",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "linkedin.showcase.get",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "linktree",
+   "capabilities": [
+    {
+     "id": "linktree.directory.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "linktree.directory.profiles",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "linktree.profile.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "linktree.profile.posts",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "linktree.profile.shop",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "mmt",
+   "capabilities": [
+    {
+     "id": "mmt.buses.details",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "mmt.buses.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "mmt.packages.details",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "mmt.packages.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "mmt.search.airports",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "mmt.trains.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "medplus",
+   "capabilities": [
+    {
+     "id": "medplus.categories.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "medplus.category.products",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "medplus.pincode.check",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "medplus.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "medplus.search.products",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "meesho",
+   "capabilities": [
+    {
+     "id": "meesho.catalog.categories",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "meesho.catalog.category",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "meesho.catalog.filters",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "meesho.catalog.popular_searches",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "meesho.catalog.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "meesho.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "meesho.product.reviews",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "morrisons",
+   "capabilities": [
+    {
+     "id": "morrisons.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "morrisons.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "morrisons.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "morrisons.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "morrisons.promotion.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "morrisons.stores.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "nppa",
+   "capabilities": [
+    {
+     "id": "nppa.brand.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "nppa.brand.substitutes",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "nppa.formulation.brands",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "nppa.formulation.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "nppa.search.brands",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "nppa.search.formulations",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "nana",
+   "capabilities": [
+    {
+     "id": "nana.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "nana.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "nana.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "nana.products.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "netmeds",
+   "capabilities": [
+    {
+     "id": "netmeds.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "netmeds.collection.products",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "netmeds.collections.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "netmeds.product.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "netmeds.product.price",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "netmeds.product.substitutes",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "netmeds.search.products",
+     "timeout_ms": 90000
+    }
+   ]
+  },
+  {
+   "id": "ninja",
+   "capabilities": [
+    {
+     "id": "ninja.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.inventory.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.offers.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.store.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "ninja.stories.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "ocado",
+   "capabilities": [
+    {
+     "id": "ocado.categories.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.category.products.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.home.feed.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.product.detail.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.product.reviews.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.products.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "ocado.promotions.list",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "panda",
+   "capabilities": [
+    {
+     "id": "panda.categories.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "panda.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "panda.products.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "panda.promotions.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "panda.search",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "parkwhiz",
+   "capabilities": [
+    {
+     "id": "parkwhiz.event-quotes",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.event.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.facilities.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.facility.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.facility.reviews",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.hubs.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.monthly-parking.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.parking.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.search-events",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "parkwhiz.search-venues",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.smart-lookup",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "parkwhiz.venue.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "pepperfry",
+   "capabilities": [
+    {
+     "id": "pepperfry.catalog.category",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pepperfry.deals.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pepperfry.pincode.check",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "pepperfry.product.get",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "pharmeasy",
+   "capabilities": [
+    {
+     "id": "pharmeasy.category.products",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pharmeasy.get_medicine_details",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pharmeasy.list_categories",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pharmeasy.product.substitutes",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pharmeasy.search_medicines",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pharmeasy.search_products",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "pinterest",
+   "capabilities": [
+    {
+     "id": "pinterest.board-full.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "pinterest.board-id.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "pinterest.board-info.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pinterest.board-pins.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pinterest.pin.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "pinterest.section-pins.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "pinterest.section.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "pinterest.user-boards.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "pinterest.user.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "capabilities": [
+    {
+     "id": "producthunt.category",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "producthunt.feed",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "producthunt.homepage",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "producthunt.leaderboard",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "producthunt.product",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "producthunt.product.reviews",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "producthunt.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "producthunt.topic",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "producthunt.user",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "capabilities": [
+    {
+     "id": "reddit.comments.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.post.comments.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.post.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.posts.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.posts.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.subreddit.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.subreddit.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.user.comments.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "reddit.user.posts.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "redfin",
+   "capabilities": [
+    {
+     "id": "redfin.agent.profile",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "redfin.listings.for_rent",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "redfin.listings.sold",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "redfin.market.trends",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "redfin.property.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "redfin.search.listings",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "sainsburys",
+   "capabilities": [
+    {
+     "id": "sainsburys.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "sainsburys.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "sainsburys.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "sainsburys.products.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "sainsburys.promotions.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "smart-recruiters",
+   "capabilities": [
+    {
+     "id": "smart-recruiters.departments.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "smart-recruiters.job-taxonomies.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "smart-recruiters.job.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "smart-recruiters.jobs.global-search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "smart-recruiters.jobs.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "snapchat",
+   "capabilities": [
+    {
+     "id": "snapchat.lens.directory",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.lens.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.profile.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.spotlight.comments",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.spotlight.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.story.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "snapchat.user.highlights",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "spothero",
+   "capabilities": [
+    {
+     "id": "spothero.event-facilities",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "spothero.event.get",
+     "timeout_ms": 15000
+    },
+    {
+     "id": "spothero.lookup",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "spothero.monthly-parking.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "spothero.parking.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "spothero.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "spothero.venues",
+     "timeout_ms": 15000
+    }
+   ]
+  },
+  {
+   "id": "swiggy",
+   "capabilities": [
+    {
+     "id": "swiggy.ads.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "swiggy.ads.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "swiggy.area.ads.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy.area.menu_items",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy.area.restaurants",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy.categories",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "swiggy.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "swiggy.list.all_restaurants",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy.list.restaurants",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "swiggy.menu",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "swiggy.menu.area_items",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy.menu.items",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "swiggy.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "swiggy.search.dishes",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "swiggy.search.restaurants",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "swiggy-instamart",
+   "capabilities": [
+    {
+     "id": "swiggy-instamart.categories.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.category.products.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.collection.products.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.eta",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.home.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.location.resolve",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.location.serviceability",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.product.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "swiggy-instamart.products.search",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "talabatmart",
+   "capabilities": [
+    {
+     "id": "talabatmart.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "talabatmart.collections.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "talabatmart.globalid.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "talabatmart.products.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "talabatmart.userlocation.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "talabatmart.vendor.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "tata-1mg",
+   "capabilities": [
+    {
+     "id": "tata-1mg.category.products",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tata-1mg.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tata-1mg.product.reviews",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tata-1mg.product.substitutes",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tata-1mg.search.products",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "tatacliq",
+   "capabilities": [
+    {
+     "id": "tatacliq.search.typeahead",
+     "timeout_ms": 15000
+    }
+   ]
+  },
+  {
+   "id": "telegram",
+   "capabilities": [
+    {
+     "id": "telegram.account.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "telegram.channel.posts.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "telegram.channel.search_posts",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "telegram.post.comments.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "telegram.post.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "tesco",
+   "capabilities": [
+    {
+     "id": "tesco.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tesco.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tesco.offers.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tesco.product.detail.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tesco.products.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "threads",
+   "capabilities": [
+    {
+     "id": "threads.home.feed",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "threads.post",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.post.replies",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.profile",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.profile.feed",
+     "timeout_ms": 90000
+    },
+    {
+     "id": "threads.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.search.users",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.tag",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "threads.user.threads",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "tiktok",
+   "capabilities": [
+    {
+     "id": "tiktok.collection.videos",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.comment.replies",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.feed.trending",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.hashtag.posts",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.live.get",
+     "timeout_ms": 10000
+    },
+    {
+     "id": "tiktok.music.info",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.music.posts",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.post.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.profile.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.shop.product.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.shop.products",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.shop.reviews",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.shop.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.user.followers",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.user.following",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.user.live",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.user.videos",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.video.comments",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "tiktok.video.transcript",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "tiktok-adlibrary",
+   "capabilities": [
+    {
+     "id": "tiktok-adlibrary.ad.detail.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "tiktok-adlibrary.ad.search",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "tiktok-adlibrary.ads.report.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "tiktok-adlibrary.advertiser-ads.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "tiktok-adlibrary.advertiser.search",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "tiktok-adlibrary.regions.list",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "toyou",
+   "capabilities": [
+    {
+     "id": "toyou.categories.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "toyou.merchant.get",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "toyou.operation_areas.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "toyou.products.list",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "tripcom",
+   "capabilities": [
+    {
+     "id": "tripcom.attractions.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.attractions.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.car_rental.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.flight.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.hotel.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.hotel.reviews.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.hotel.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tripcom.train.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "trustpilot",
+   "capabilities": [
+    {
+     "id": "trustpilot.product.rating.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "trustpilot.product.summary.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "truthsocial",
+   "capabilities": [
+    {
+     "id": "truthsocial.account.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "truthsocial.post.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "truthsocial.posts.list",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "tumblr",
+   "capabilities": [
+    {
+     "id": "tumblr.images.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.post-images.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.post-replies.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.post.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.posts.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.posts.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.profile.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.raw-posts.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.raw-profile.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.tag-posts.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "tumblr.tag.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "twitch",
+   "capabilities": [
+    {
+     "id": "twitch.channel.clips",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.channel.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.channel.schedule",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.channel.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.channel.videos",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.clip.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.game.streams",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "twitch.video.get",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "uniqlo",
+   "capabilities": [
+    {
+     "id": "uniqlo.categories.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "uniqlo.category.products.list",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "uniqlo.product.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "uniqlo.products.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "web",
+   "capabilities": [
+    {
+     "id": "web.crawl",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "web.extract",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "web.markdown",
+     "timeout_ms": 600000
+    },
+    {
+     "id": "web.page.archive",
+     "timeout_ms": 600000
+    },
+    {
+     "id": "web.pages.capture",
+     "timeout_ms": 600000
+    },
+    {
+     "id": "web.screenshot",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "web.sitemap",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "waitrose",
+   "capabilities": [
+    {
+     "id": "waitrose.categories.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.category.products.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.product.detail.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.product.rating.get",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.product.reviews.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.product.sellers.list",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.products.search",
+     "timeout_ms": 45000
+    },
+    {
+     "id": "waitrose.promotions.list",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "web-search",
+   "capabilities": [
+    {
+     "id": "web.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "workday",
+   "capabilities": [
+    {
+     "id": "workday.career_sites.discover",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "workday.job.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "workday.jobs.facets",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "workday.jobs.search",
+     "timeout_ms": 45000
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "capabilities": [
+    {
+     "id": "x.tweet.syndication",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "youtube",
+   "capabilities": [
+    {
+     "id": "youtube.channel-community.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.channel-live.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.channel-playlists.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.channel-shorts.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.channel-videos.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.channel.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.comments.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.feed.trending",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.hashtag.list",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "youtube.playlist.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.post.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.search.query",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.transcript.get",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "youtube.video.get",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "zepto",
+   "capabilities": [
+    {
+     "id": "zepto.catalog",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.catalog.multi_location",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.categories",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.category.products",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.eta",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.location",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.place.details",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.place.resolve",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "zepto.product",
+     "timeout_ms": 180000
+    }
+   ]
+  },
+  {
+   "id": "zillow",
+   "capabilities": [
+    {
+     "id": "zillow.listings.rent",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "zillow.location.suggest",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "zillow.search.listings",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "zillow.spatial.by_coordinates",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "zillow.spatial.by_polygon",
+     "timeout_ms": 120000
+    }
+   ]
+  },
+  {
+   "id": "zip-recruiter",
+   "capabilities": [
+    {
+     "id": "zip-recruiter.job.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zip-recruiter.job.related",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zip-recruiter.jobs.search",
+     "timeout_ms": 30000
+    }
+   ]
+  },
+  {
+   "id": "zomato",
+   "capabilities": [
+    {
+     "id": "zomato.cities",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.collections",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.cuisines",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.location.search",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurant.delivery",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "zomato.restaurant.get",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurant.menu",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurant.menu_images",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurant.offers",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurant.ordermenu",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "zomato.restaurant.reviews",
+     "timeout_ms": 30000
+    },
+    {
+     "id": "zomato.restaurants.all",
+     "timeout_ms": 120000
+    },
+    {
+     "id": "zomato.restaurants.list",
+     "timeout_ms": 60000
+    },
+    {
+     "id": "zomato.search",
+     "timeout_ms": 60000
+    }
+   ]
+  },
+  {
+   "id": "ebay",
+   "capabilities": [
+    {
+     "id": "ebay.deals.list",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.item.deferred_promotions",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.item.promotions",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.product.reviews.list",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.seller.feedback.list",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.store.get",
+     "timeout_ms": 180000
+    },
+    {
+     "id": "ebay.store.items.list",
+     "timeout_ms": 180000
+    }
+   ]
+  }
+ ]
+}

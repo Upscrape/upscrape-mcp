@@ -1,0 +1,22 @@
+{
+  "name": "upscrape-skills",
+  "displayName": "Upscrape",
+  "description": "Live data from more than 80 commerce, grocery, pharmacy, jobs, social, ads, maps and trends sites, plus skills that turn it into an answer. Ask for a price, a competitor's ads, a hiring board, a lead list or a week of search interest and the plugin reads the real site, names what replied and reports the credits it spent.",
+  "version": "0.14.6",
+  "skills": "./skills/",
+  "author": {
+    "name": "Upscrape",
+    "url": "https://upscrape.com"
+  },
+  "homepage": "https://upscrape.com",
+  "license": "MIT",
+  "keywords": [
+    "upscrape",
+    "instagram",
+    "competitor-tracking",
+    "social-media",
+    "dashboard",
+    "analytics"
+  ],
+  "repository": "https://github.com/Upscrape/upscrape-mcp/tree/claude-plugin-dist"
+}

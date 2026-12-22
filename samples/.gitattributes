@@ -1,0 +1,3 @@
+# Sample exports are kept exactly as the export wrote them: CSV rows end in
+# CRLF (RFC 4180), so the carriage return is not trailing whitespace here.
+*.csv whitespace=cr-at-eol
