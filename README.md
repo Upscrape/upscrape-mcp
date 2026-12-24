@@ -129,6 +129,32 @@ to the URL, for example `https://data.upscrape.com/mcp?platforms=blinkit`. See
 [tool pinning](https://upscrape.com/docs/mcp/pinning) and
 [tools](https://upscrape.com/docs/mcp/tools).
 
+## Platforms
+
+81 platforms in 13 categories, as listed in the
+[catalog](https://upscrape.com/scrapers) on 2026-12-24. Each platform page
+shows its endpoints, input schema and price per request. New platforms appear
+in the catalog first.
+
+- **Social media:** [TikTok](https://upscrape.com/scrapers/tiktok), [Instagram](https://upscrape.com/scrapers/instagram), [YouTube](https://upscrape.com/scrapers/youtube), [LinkedIn](https://upscrape.com/scrapers/linkedin), [Reddit](https://upscrape.com/scrapers/reddit), [X (Twitter)](https://upscrape.com/scrapers/x), [Facebook](https://upscrape.com/scrapers/facebook), [Pinterest](https://upscrape.com/scrapers/pinterest), [Threads](https://upscrape.com/scrapers/threads), [Bluesky](https://upscrape.com/scrapers/bluesky), [Tumblr](https://upscrape.com/scrapers/tumblr), [Discord](https://upscrape.com/scrapers/discord), [Linktree](https://upscrape.com/scrapers/linktree), [Are.na](https://upscrape.com/scrapers/arena), [Kick](https://upscrape.com/scrapers/kick), [Snapchat](https://upscrape.com/scrapers/snapchat), [Telegram](https://upscrape.com/scrapers/telegram), [Truth Social](https://upscrape.com/scrapers/truthsocial), [Twitch](https://upscrape.com/scrapers/twitch)
+- **E-commerce & marketplaces:** [Amazon](https://upscrape.com/scrapers/amazon), [eBay](https://upscrape.com/scrapers/ebay), [Flipkart](https://upscrape.com/scrapers/flipkart), [Meesho](https://upscrape.com/scrapers/meesho), [IKEA](https://upscrape.com/scrapers/ikea), [Pepperfry](https://upscrape.com/scrapers/pepperfry), [Uniqlo](https://upscrape.com/scrapers/uniqlo), [Tata CLiQ](https://upscrape.com/scrapers/tatacliq)
+- **Supermarkets & grocery:** [Tesco](https://upscrape.com/scrapers/tesco), [Asda](https://upscrape.com/scrapers/asda), [Sainsbury's](https://upscrape.com/scrapers/sainsburys), [Waitrose](https://upscrape.com/scrapers/waitrose), [Morrisons](https://upscrape.com/scrapers/morrisons), [Ocado](https://upscrape.com/scrapers/ocado), [Iceland](https://upscrape.com/scrapers/iceland), [Aldi UK](https://upscrape.com/scrapers/aldi), [Lidl](https://upscrape.com/scrapers/lidl), [JioMart](https://upscrape.com/scrapers/jiomart), [Carrefour](https://upscrape.com/scrapers/carrefourksa), [Panda Saudi Arabia](https://upscrape.com/scrapers/panda)
+- **Quick commerce & food delivery:** [Blinkit](https://upscrape.com/scrapers/blinkit), [Zepto](https://upscrape.com/scrapers/zepto), [Swiggy Instamart](https://upscrape.com/scrapers/swiggy-instamart), [Flipkart Minutes](https://upscrape.com/scrapers/flipkart-minutes), [Swiggy](https://upscrape.com/scrapers/swiggy), [Zomato](https://upscrape.com/scrapers/zomato), [Nana Express](https://upscrape.com/scrapers/nana), [TalabatMart](https://upscrape.com/scrapers/talabatmart), [HungerStation Market](https://upscrape.com/scrapers/hungerstation), [Keeta Keemart](https://upscrape.com/scrapers/keeta), [ToYou](https://upscrape.com/scrapers/toyou), [Ninja](https://upscrape.com/scrapers/ninja)
+- **Jobs:** [Greenhouse](https://upscrape.com/scrapers/greenhouse), [Ashby](https://upscrape.com/scrapers/ashby), [Workday](https://upscrape.com/scrapers/workday), [SmartRecruiters](https://upscrape.com/scrapers/smart-recruiters), [ZipRecruiter](https://upscrape.com/scrapers/zip-recruiter), [Foundit](https://upscrape.com/scrapers/foundit), [Instahyre](https://upscrape.com/scrapers/instahyre), [Internshala](https://upscrape.com/scrapers/internshala)
+- **Travel & hotels:** [Agoda](https://upscrape.com/scrapers/agoda), [MakeMyTrip](https://upscrape.com/scrapers/mmt), [Trip.com](https://upscrape.com/scrapers/tripcom)
+- **Real estate:** [Zillow](https://upscrape.com/scrapers/zillow), [Redfin](https://upscrape.com/scrapers/redfin)
+- **Maps & reviews:** [Google Maps](https://upscrape.com/scrapers/googlemaps), [Trustpilot](https://upscrape.com/scrapers/trustpilot), [Product Hunt](https://upscrape.com/scrapers/producthunt)
+- **AI & search engines:** [Web Search](https://upscrape.com/scrapers/web-search)
+- **Company & market data:** [Google Trends](https://upscrape.com/scrapers/google_trends), [BuiltWith](https://upscrape.com/scrapers/builtwith)
+- **Pharmacy & medicine:** [Apollo Pharmacy](https://upscrape.com/scrapers/apollo-pharmacy), [MedPlus Mart](https://upscrape.com/scrapers/medplus), [Netmeds](https://upscrape.com/scrapers/netmeds), [PharmEasy](https://upscrape.com/scrapers/pharmeasy), [Tata 1mg](https://upscrape.com/scrapers/tata-1mg), [NPPA](https://upscrape.com/scrapers/nppa)
+- **Tickets & parking:** [ParkWhiz](https://upscrape.com/scrapers/parkwhiz), [SpotHero](https://upscrape.com/scrapers/spothero)
+- **Ad libraries:** [Facebook Ad Library](https://upscrape.com/scrapers/fb-adlibrary), [Google Ads Transparency](https://upscrape.com/scrapers/google-adstransparency), [TikTok Ad Library](https://upscrape.com/scrapers/tiktok-adlibrary)
+
+For sites not on the list, the
+[Website Scraper API](https://upscrape.com/scrape-any-website) reads any public
+page, and the [Backlinks API](https://upscrape.com/scrapers/backlinks) checks
+the backlinks of any domain.
+
 ## Pricing
 
 Prepaid credits, no subscription. Each capability publishes its price in
